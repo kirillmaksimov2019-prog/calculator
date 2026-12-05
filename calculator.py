@@ -16,7 +16,7 @@ class Calculator:
     # 1. Сложение
     def add(self, a: float, b: float) -> float:
         """Сложение: a + b."""
-        return
+        return a + b
 
     # 2. Вычитание
     def subtract(self, a: float, b: float) -> float:
