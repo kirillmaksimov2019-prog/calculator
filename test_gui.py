@@ -240,6 +240,5 @@ class TestDisplayFormatting(GuiTestCase):
                 self.g._set_display_value(value)
                 self.assertEqual(self.shown, expected)
 
-
 if __name__ == "__main__":
     unittest.main(verbosity=2)
