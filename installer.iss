@@ -1,7 +1,10 @@
 [Setup]
 AppName=Calculator
 AppVersion=1.0.0
-DefaultDirName={autopf}\Calculator
+PrivilegesRequired=lowest
+DefaultDirName={localappdata}\Programs\Calculator
+AllowNoIcons=yes
+CreateUninstallRegKey=not WizardSilent
 DefaultGroupName=Calculator
 OutputDir=installer_out
 OutputBaseFilename=calculator_setup
